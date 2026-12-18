@@ -12,7 +12,7 @@
 ?>
 <div class="field">
   <label for="judul">Judul todo</label>
-  <input type="text" id="judul" name="judul" maxlength="100" required
+  <input type="text" id="judul" name="judul" maxlength="100" 
          placeholder="Contoh: Kerjakan laporan praktikum"
          value="<?= htmlspecialchars($nilai['judul']) ?>">
   <?php if (isset($errors['judul'])): ?>
@@ -22,7 +22,7 @@
 
 <div class="field">
   <label for="kategori">Kategori</label>
-  <select id="kategori" name="kategori" required>
+  <select id="kategori" name="kategori" >
     <option value="">Pilih kategori</option>
     <?php foreach ($pilihan_kategori as $kategori): ?>
       <option value="<?= $kategori ?>" <?= $nilai['kategori'] === $kategori ? 'selected' : '' ?>><?= $kategori ?></option>
@@ -38,7 +38,7 @@
   <div class="radio-group">
     <?php foreach ($pilihan_prioritas as $prioritas): ?>
       <label class="radio">
-        <input type="radio" name="prioritas" value="<?= $prioritas ?>" required
+        <input type="radio" name="prioritas" value="<?= $prioritas ?>" 
                <?= $nilai['prioritas'] === $prioritas ? 'checked' : '' ?>>
         <?= $prioritas ?>
       </label>
